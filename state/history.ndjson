@@ -898,3 +898,4 @@
 {"date":"2026-12-01","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-01T11:00:37.026Z"}
 {"date":"2026-12-01","slot":"morning_light","status":"sent","kind":"habit","habit":"morning_light","whyId":"ml19","optional":true,"cycle":5,"targetLabel":"7:15 AM","at":"2026-12-01T12:15:20.298Z"}
 {"date":"2026-12-01","slot":"morning_reflection","status":"sent","kind":"fact","factId":"sleep-05","library":"sleep","category":"cardiometabolic","jackpot":false,"cycle":10,"promptId":"p08","mechanism":"elaborative_interrogation","targetLabel":"7:58 AM","at":"2026-12-01T12:58:02.053Z"}
+{"date":"2026-12-01","slot":"midday_essentialism","status":"sent","kind":"fact","factId":"lucid-05","library":"lucid","category":"lucid-performance","jackpot":false,"cycle":10,"promptId":"p02","mechanism":"implementation_intention","targetLabel":"12:13 PM","at":"2026-12-01T17:13:16.672Z"}
