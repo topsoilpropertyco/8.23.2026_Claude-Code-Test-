@@ -8,103 +8,6 @@
     "sleep-04"
   ],
   "sends": {
-    "2026-10-24": {
-      "intake": {
-        "status": "sent",
-        "kind": "intake",
-        "targetLabel": "6:00 AM",
-        "at": "2026-10-24T10:00:15.916Z"
-      },
-      "morning_light": {
-        "status": "sent",
-        "kind": "habit",
-        "habit": "morning_light",
-        "whyId": "ml06",
-        "optional": false,
-        "cycle": 3,
-        "targetLabel": "7:15 AM",
-        "at": "2026-10-24T11:15:02.140Z"
-      },
-      "morning_reflection": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-01",
-        "library": "sleep",
-        "category": "stress",
-        "jackpot": false,
-        "cycle": 6,
-        "promptId": "p02",
-        "mechanism": "implementation_intention",
-        "targetLabel": "7:58 AM",
-        "at": "2026-10-24T11:58:21.787Z"
-      },
-      "midday_essentialism": {
-        "status": "missed",
-        "at": "2026-10-24T18:43:15.070Z"
-      },
-      "afternoon_boundary": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-35",
-        "library": "sleep",
-        "category": "circadian",
-        "jackpot": true,
-        "cycle": 6,
-        "promptId": "p25",
-        "mechanism": "subtraction",
-        "targetLabel": "3:40 PM",
-        "at": "2026-10-24T19:40:05.582Z"
-      },
-      "evening_winddown": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-38",
-        "library": "sleep",
-        "category": "environment",
-        "jackpot": false,
-        "cycle": 6,
-        "promptId": "p11",
-        "mechanism": "prospective_regret",
-        "targetLabel": "6:30 PM",
-        "at": "2026-10-24T22:30:02.692Z"
-      },
-      "blue_blockers": {
-        "status": "sent",
-        "kind": "habit",
-        "habit": "blue_blockers",
-        "whyId": "bb05",
-        "optional": false,
-        "cycle": 3,
-        "targetLabel": "7:30 PM",
-        "at": "2026-10-24T23:30:15.760Z"
-      },
-      "work_shutdown": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "lucid-15",
-        "library": "lucid",
-        "category": "lucid-clinical",
-        "jackpot": false,
-        "cycle": 6,
-        "promptId": "p27",
-        "mechanism": "minimum_viable",
-        "targetLabel": "9:03 PM",
-        "at": "2026-10-25T01:03:13.239Z"
-      },
-      "terminal_bedtime": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "lucid-02",
-        "library": "lucid",
-        "category": "lucid-neuro",
-        "jackpot": false,
-        "cycle": 6,
-        "promptId": "p07",
-        "mechanism": "elaborative_interrogation",
-        "targetLabel": "9:51 PM",
-        "at": "2026-10-25T01:51:13.463Z"
-      }
-    },
     "2026-10-25": {
       "intake": {
         "status": "sent",
@@ -4229,10 +4132,27 @@
         "targetLabel": "10:06 PM",
         "at": "2026-12-03T03:06:05.622Z"
       }
+    },
+    "2026-12-03": {
+      "intake": {
+        "status": "sent",
+        "kind": "intake",
+        "targetLabel": "6:00 AM",
+        "at": "2026-12-03T11:00:53.834Z"
+      }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3407,
+      "kind": "intake",
+      "factId": null,
+      "promptId": null,
+      "mechanism": null,
+      "slot": "intake",
+      "at": "2026-12-03T11:00:53.834Z"
+    },
     {
       "messageId": 3404,
       "kind": "fact",
@@ -4331,15 +4251,6 @@
       "mechanism": "anchoring",
       "slot": "work_shutdown",
       "at": "2026-12-02T01:44:04.903Z"
-    },
-    {
-      "messageId": 3378,
-      "kind": "habit",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "blue_blockers",
-      "at": "2026-12-02T00:30:21.693Z"
     }
   ],
   "promptCycle": 21,
