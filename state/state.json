@@ -4196,11 +4196,30 @@
         "mechanism": "implementation_intention",
         "targetLabel": "6:19 PM",
         "at": "2026-12-03T23:19:18.008Z"
+      },
+      "blue_blockers": {
+        "status": "sent",
+        "kind": "habit",
+        "habit": "blue_blockers",
+        "whyId": "bb11",
+        "optional": false,
+        "cycle": 5,
+        "targetLabel": "7:30 PM",
+        "at": "2026-12-04T00:30:13.704Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3426,
+      "kind": "habit",
+      "factId": null,
+      "promptId": null,
+      "mechanism": null,
+      "slot": "blue_blockers",
+      "at": "2026-12-04T00:30:13.704Z"
+    },
     {
       "messageId": 3424,
       "kind": "fact",
@@ -4299,15 +4318,6 @@
       "mechanism": "prospective_regret",
       "slot": "afternoon_boundary",
       "at": "2026-12-02T21:07:07.462Z"
-    },
-    {
-      "messageId": 3391,
-      "kind": "fact",
-      "factId": "sleep-30",
-      "promptId": "p14",
-      "mechanism": "mental_contrasting",
-      "slot": "midday_essentialism",
-      "at": "2026-12-02T17:11:26.755Z"
     }
   ],
   "promptCycle": 21,
@@ -4374,7 +4384,6 @@
     "blue_blockers": {
       "cycle": 5,
       "remaining": [
-        "bb11",
         "bb03",
         "bb08",
         "bb23",
