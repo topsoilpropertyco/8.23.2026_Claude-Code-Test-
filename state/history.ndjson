@@ -943,3 +943,4 @@
 {"date":"2026-12-06","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-06T11:00:15.615Z"}
 {"date":"2026-12-06","slot":"morning_light","status":"sent","kind":"habit","habit":"morning_light","whyId":"ml08","optional":false,"cycle":5,"targetLabel":"7:15 AM","at":"2026-12-06T12:15:03.010Z"}
 {"date":"2026-12-06","slot":"morning_reflection","status":"sent","kind":"fact","factId":"sleep-01","library":"sleep","category":"stress","jackpot":true,"cycle":11,"promptId":"p20","mechanism":"attribution","targetLabel":"8:20 AM","at":"2026-12-06T13:20:10.644Z"}
+{"date":"2026-12-06","slot":"midday_essentialism","status":"sent","kind":"fact","factId":"sleep-24","library":"sleep","category":"longevity","jackpot":false,"cycle":11,"promptId":"p25","mechanism":"subtraction","targetLabel":"11:52 AM","at":"2026-12-06T16:52:07.327Z"}
