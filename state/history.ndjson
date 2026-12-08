@@ -958,3 +958,4 @@
 {"date":"2026-12-07","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb07","optional":false,"cycle":5,"targetLabel":"7:30 PM","at":"2026-12-08T00:30:12.732Z"}
 {"date":"2026-12-07","slot":"work_shutdown","status":"sent","kind":"fact","factId":"sleep-32","library":"sleep","category":"circadian","jackpot":false,"cycle":11,"promptId":"p05","mechanism":"identity","targetLabel":"9:03 PM","at":"2026-12-08T02:03:22.944Z"}
 {"date":"2026-12-07","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"sleep-35","library":"sleep","category":"circadian","jackpot":false,"cycle":11,"promptId":"p23","mechanism":"episodic_future_thinking","targetLabel":"9:52 PM","at":"2026-12-08T02:52:22.809Z"}
+{"date":"2026-12-08","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-08T11:00:16.936Z"}
