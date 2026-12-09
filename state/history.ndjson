@@ -970,3 +970,4 @@
 {"date":"2026-12-09","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-09T11:00:37.866Z"}
 {"date":"2026-12-09","slot":"morning_light","status":"sent","kind":"habit","habit":"morning_light","whyId":"ml24","optional":false,"cycle":5,"targetLabel":"7:15 AM","at":"2026-12-09T12:15:15.414Z"}
 {"date":"2026-12-09","slot":"morning_reflection","status":"sent","kind":"fact","factId":"lucid-13","library":"lucid","category":"lucid-induction","jackpot":true,"cycle":11,"promptId":"p19","mechanism":"attribution","targetLabel":"7:58 AM","at":"2026-12-09T12:58:15.237Z"}
+{"date":"2026-12-09","slot":"midday_essentialism","status":"sent","kind":"fact","factId":"lucid-05","library":"lucid","category":"lucid-performance","jackpot":false,"cycle":11,"promptId":"p17","mechanism":"self_efficacy","targetLabel":"12:02 PM","at":"2026-12-09T17:02:02.188Z"}
