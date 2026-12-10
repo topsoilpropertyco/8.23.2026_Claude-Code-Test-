@@ -976,3 +976,4 @@
 {"date":"2026-12-09","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb15","optional":false,"cycle":5,"targetLabel":"7:30 PM","at":"2026-12-10T00:30:06.902Z"}
 {"date":"2026-12-09","slot":"work_shutdown","status":"sent","kind":"fact","factId":"sleep-02","library":"sleep","category":"brain","jackpot":false,"cycle":11,"promptId":"p04","mechanism":"identity","targetLabel":"9:07 PM","at":"2026-12-10T02:07:06.179Z"}
 {"date":"2026-12-09","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"sleep-37","library":"sleep","category":"environment","jackpot":false,"cycle":11,"promptId":"p12","mechanism":"prospective_regret","targetLabel":"10:03 PM","at":"2026-12-10T03:03:26.464Z"}
+{"date":"2026-12-10","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-10T11:00:13.160Z"}
