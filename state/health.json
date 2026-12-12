@@ -1,10 +1,10 @@
 {
   "_comment": "Score-free pipeline health, written by bin/build-night-data.mjs. Public file: counts and booleans only, never a score or a vital value.",
-  "generated": "2026-12-11T13:55:40.716Z",
-  "night": "2026-12-11",
+  "generated": "2026-12-12T13:59:01.903Z",
+  "night": "2026-12-12",
   "daysBehind": 0,
   "stale": false,
-  "nightsOnRecord": 1151,
+  "nightsOnRecord": 1152,
   "hasSleepPeriod": true,
   "vitalsPresent": 13,
   "vitalsTotal": 13,
