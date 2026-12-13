@@ -1003,3 +1003,4 @@
 {"date":"2026-12-12","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb16","optional":false,"cycle":5,"targetLabel":"7:30 PM","at":"2026-12-13T00:30:08.067Z"}
 {"date":"2026-12-12","slot":"work_shutdown","status":"sent","kind":"fact","factId":"lucid-02","library":"lucid","category":"lucid-neuro","jackpot":false,"cycle":11,"promptId":"p01","mechanism":"implementation_intention","targetLabel":"9:03 PM","at":"2026-12-13T02:03:19.966Z"}
 {"date":"2026-12-12","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"lucid-01","library":"lucid","category":"lucid-performance","jackpot":false,"cycle":12,"promptId":"p16","mechanism":"anchoring","targetLabel":"10:08 PM","at":"2026-12-13T03:08:20.915Z"}
+{"date":"2026-12-13","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-13T11:00:55.210Z"}

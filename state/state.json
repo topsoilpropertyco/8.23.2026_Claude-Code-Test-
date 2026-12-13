@@ -58,112 +58,6 @@
     "sleep-33"
   ],
   "sends": {
-    "2026-11-03": {
-      "intake": {
-        "status": "sent",
-        "kind": "intake",
-        "targetLabel": "6:00 AM",
-        "at": "2026-11-03T11:00:07.598Z"
-      },
-      "morning_light": {
-        "status": "sent",
-        "kind": "habit",
-        "habit": "morning_light",
-        "whyId": "ml16",
-        "optional": false,
-        "cycle": 3,
-        "targetLabel": "7:15 AM",
-        "at": "2026-11-03T12:15:09.452Z"
-      },
-      "morning_reflection": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-22",
-        "library": "sleep",
-        "category": "immunity",
-        "jackpot": false,
-        "cycle": 7,
-        "promptId": "p17",
-        "mechanism": "self_efficacy",
-        "targetLabel": "8:20 AM",
-        "at": "2026-11-03T13:20:25.071Z"
-      },
-      "midday_essentialism": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-34",
-        "library": "sleep",
-        "category": "hormones",
-        "jackpot": false,
-        "cycle": 7,
-        "promptId": "p12",
-        "mechanism": "prospective_regret",
-        "targetLabel": "12:03 PM",
-        "at": "2026-11-03T17:03:03.475Z"
-      },
-      "afternoon_boundary": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-37",
-        "library": "sleep",
-        "category": "environment",
-        "jackpot": false,
-        "cycle": 7,
-        "promptId": "p22",
-        "mechanism": "commitment",
-        "targetLabel": "3:50 PM",
-        "at": "2026-11-03T20:50:25.470Z"
-      },
-      "evening_winddown": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "lucid-14",
-        "library": "lucid",
-        "category": "lucid-induction",
-        "jackpot": false,
-        "cycle": 7,
-        "promptId": "p11",
-        "mechanism": "prospective_regret",
-        "targetLabel": "6:16 PM",
-        "at": "2026-11-03T23:16:02.188Z"
-      },
-      "blue_blockers": {
-        "status": "sent",
-        "kind": "habit",
-        "habit": "blue_blockers",
-        "whyId": "bb09",
-        "optional": false,
-        "cycle": 3,
-        "targetLabel": "7:30 PM",
-        "at": "2026-11-04T00:30:06.284Z"
-      },
-      "work_shutdown": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-31",
-        "library": "sleep",
-        "category": "brain",
-        "jackpot": true,
-        "cycle": 7,
-        "promptId": "p10",
-        "mechanism": "prospective_regret",
-        "targetLabel": "8:53 PM",
-        "at": "2026-11-04T01:53:10.509Z"
-      },
-      "terminal_bedtime": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-39",
-        "library": "sleep",
-        "category": "brain",
-        "jackpot": false,
-        "cycle": 7,
-        "promptId": "p21",
-        "mechanism": "commitment",
-        "targetLabel": "9:43 PM",
-        "at": "2026-11-04T02:43:14.001Z"
-      }
-    },
     "2026-11-04": {
       "intake": {
         "status": "sent",
@@ -4288,10 +4182,27 @@
         "targetLabel": "10:08 PM",
         "at": "2026-12-13T03:08:20.915Z"
       }
+    },
+    "2026-12-13": {
+      "intake": {
+        "status": "sent",
+        "kind": "intake",
+        "targetLabel": "6:00 AM",
+        "at": "2026-12-13T11:00:55.210Z"
+      }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3716,
+      "kind": "intake",
+      "factId": null,
+      "promptId": null,
+      "mechanism": null,
+      "slot": "intake",
+      "at": "2026-12-13T11:00:55.210Z"
+    },
     {
       "messageId": 3713,
       "kind": "fact",
@@ -4390,15 +4301,6 @@
       "mechanism": "prospective_regret",
       "slot": "work_shutdown",
       "at": "2026-12-12T02:08:15.379Z"
-    },
-    {
-      "messageId": 3675,
-      "kind": "habit",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "blue_blockers",
-      "at": "2026-12-12T00:30:18.370Z"
     }
   ],
   "promptCycle": 23,
