@@ -11,7 +11,6 @@
     "sleep-14",
     "sleep-07",
     "lucid-05",
-    "sleep-23",
     "sleep-21",
     "lucid-13",
     "sleep-11",
@@ -4217,11 +4216,33 @@
         "mechanism": "prospective_regret",
         "targetLabel": "12:03 PM",
         "at": "2026-12-14T17:03:19.949Z"
+      },
+      "afternoon_boundary": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "sleep-23",
+        "library": "sleep",
+        "category": "cardiometabolic",
+        "jackpot": false,
+        "cycle": 12,
+        "promptId": "p28",
+        "mechanism": "minimum_viable",
+        "targetLabel": "4:12 PM",
+        "at": "2026-12-14T21:12:09.919Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3764,
+      "kind": "fact",
+      "factId": "sleep-23",
+      "promptId": "p28",
+      "mechanism": "minimum_viable",
+      "slot": "afternoon_boundary",
+      "at": "2026-12-14T21:12:09.919Z"
+    },
     {
       "messageId": 3754,
       "kind": "fact",
@@ -4320,20 +4341,10 @@
       "mechanism": "identity",
       "slot": "morning_reflection",
       "at": "2026-12-13T13:09:18.336Z"
-    },
-    {
-      "messageId": 3717,
-      "kind": "habit",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "morning_light",
-      "at": "2026-12-13T12:15:16.845Z"
     }
   ],
   "promptCycle": 23,
   "promptRemaining": [
-    "p28",
     "p19",
     "p11"
   ],
