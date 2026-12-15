@@ -3,7 +3,6 @@
   "cycle": 12,
   "remaining": [
     "sleep-28",
-    "lucid-07",
     "sleep-15",
     "lucid-06",
     "sleep-14",
@@ -4263,11 +4262,33 @@
         "mechanism": "attribution",
         "targetLabel": "8:50 PM",
         "at": "2026-12-15T01:50:15.360Z"
+      },
+      "terminal_bedtime": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "lucid-07",
+        "library": "lucid",
+        "category": "lucid-neuro",
+        "jackpot": false,
+        "cycle": 12,
+        "promptId": "p18",
+        "mechanism": "self_efficacy",
+        "targetLabel": "10:09 PM",
+        "at": "2026-12-15T03:09:09.362Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3773,
+      "kind": "fact",
+      "factId": "lucid-07",
+      "promptId": "p18",
+      "mechanism": "self_efficacy",
+      "slot": "terminal_bedtime",
+      "at": "2026-12-15T03:09:09.362Z"
+    },
     {
       "messageId": 3771,
       "kind": "fact",
@@ -4366,19 +4387,38 @@
       "mechanism": null,
       "slot": "blue_blockers",
       "at": "2026-12-14T00:30:22.635Z"
-    },
-    {
-      "messageId": 3731,
-      "kind": "fact",
-      "factId": "sleep-17",
-      "promptId": "p07",
-      "mechanism": "elaborative_interrogation",
-      "slot": "evening_winddown",
-      "at": "2026-12-13T23:12:18.764Z"
     }
   ],
-  "promptCycle": 23,
-  "promptRemaining": [],
+  "promptCycle": 24,
+  "promptRemaining": [
+    "p25",
+    "p03",
+    "p12",
+    "p05",
+    "p15",
+    "p01",
+    "p04",
+    "p21",
+    "p10",
+    "p09",
+    "p06",
+    "p17",
+    "p23",
+    "p28",
+    "p13",
+    "p27",
+    "p20",
+    "p02",
+    "p26",
+    "p24",
+    "p14",
+    "p19",
+    "p11",
+    "p22",
+    "p08",
+    "p16",
+    "p07"
+  ],
   "coachRotation": 34,
   "affirmRotation": {
     "mechanism:identity": [
