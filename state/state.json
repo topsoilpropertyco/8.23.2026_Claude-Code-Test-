@@ -4171,11 +4171,30 @@
         "kind": "intake",
         "targetLabel": "6:00 AM",
         "at": "2026-12-16T11:00:04.759Z"
+      },
+      "morning_light": {
+        "status": "sent",
+        "kind": "habit",
+        "habit": "morning_light",
+        "whyId": "ml20",
+        "optional": false,
+        "cycle": 5,
+        "targetLabel": "7:15 AM",
+        "at": "2026-12-16T12:15:08.091Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3809,
+      "kind": "habit",
+      "factId": null,
+      "promptId": null,
+      "mechanism": null,
+      "slot": "morning_light",
+      "at": "2026-12-16T12:15:08.091Z"
+    },
     {
       "messageId": 3808,
       "kind": "intake",
@@ -4274,15 +4293,6 @@
       "mechanism": "self_efficacy",
       "slot": "terminal_bedtime",
       "at": "2026-12-15T03:09:09.362Z"
-    },
-    {
-      "messageId": 3771,
-      "kind": "fact",
-      "factId": "sleep-31",
-      "promptId": "p19",
-      "mechanism": "attribution",
-      "slot": "work_shutdown",
-      "at": "2026-12-15T01:50:15.359Z"
     }
   ],
   "promptCycle": 24,
@@ -4370,7 +4380,6 @@
     "morning_light": {
       "cycle": 5,
       "remaining": [
-        "ml20",
         "ml04",
         "ml05",
         "ml06",
