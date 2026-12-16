@@ -11,7 +11,6 @@
     "sleep-37",
     "lucid-11",
     "sleep-22",
-    "sleep-13",
     "lucid-14",
     "sleep-12",
     "sleep-05",
@@ -4205,11 +4204,33 @@
         "mechanism": "prospective_regret",
         "targetLabel": "12:14 PM",
         "at": "2026-12-16T17:14:08.318Z"
+      },
+      "afternoon_boundary": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "sleep-13",
+        "library": "sleep",
+        "category": "hormones",
+        "jackpot": false,
+        "cycle": 12,
+        "promptId": "p09",
+        "mechanism": "elaborative_interrogation",
+        "targetLabel": "4:02 PM",
+        "at": "2026-12-16T21:02:16.401Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3821,
+      "kind": "fact",
+      "factId": "sleep-13",
+      "promptId": "p09",
+      "mechanism": "elaborative_interrogation",
+      "slot": "afternoon_boundary",
+      "at": "2026-12-16T21:02:16.401Z"
+    },
     {
       "messageId": 3819,
       "kind": "fact",
@@ -4308,21 +4329,11 @@
       "mechanism": "anchoring",
       "slot": "morning_reflection",
       "at": "2026-12-15T12:53:23.119Z"
-    },
-    {
-      "messageId": 3777,
-      "kind": "habit",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "morning_light",
-      "at": "2026-12-15T12:15:18.291Z"
     }
   ],
   "promptCycle": 24,
   "promptRemaining": [
     "p10",
-    "p09",
     "p06",
     "p17",
     "p23",
