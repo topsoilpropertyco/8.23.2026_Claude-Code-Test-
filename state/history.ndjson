@@ -1030,3 +1030,4 @@
 {"date":"2026-12-15","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb20","optional":false,"cycle":5,"targetLabel":"7:30 PM","at":"2026-12-16T00:30:01.723Z"}
 {"date":"2026-12-15","slot":"work_shutdown","status":"sent","kind":"fact","factId":"lucid-06","library":"lucid","category":"lucid-creative","jackpot":false,"cycle":12,"promptId":"p05","mechanism":"identity","targetLabel":"8:59 PM","at":"2026-12-16T01:59:11.439Z"}
 {"date":"2026-12-15","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"sleep-07","library":"sleep","category":"immunity","jackpot":true,"cycle":12,"promptId":"p01","mechanism":"implementation_intention","targetLabel":"10:13 PM","at":"2026-12-16T03:13:26.193Z"}
+{"date":"2026-12-16","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-16T11:00:04.759Z"}
