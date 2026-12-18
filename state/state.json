@@ -2,7 +2,6 @@
   "version": 1,
   "cycle": 12,
   "remaining": [
-    "sleep-24",
     "lucid-14",
     "sleep-12",
     "sleep-38",
@@ -4181,11 +4180,33 @@
         "mechanism": "attribution",
         "targetLabel": "7:57 AM",
         "at": "2026-12-18T12:57:24.090Z"
+      },
+      "midday_essentialism": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "sleep-24",
+        "library": "sleep",
+        "category": "longevity",
+        "jackpot": false,
+        "cycle": 12,
+        "promptId": "p02",
+        "mechanism": "implementation_intention",
+        "targetLabel": "12:20 PM",
+        "at": "2026-12-18T17:20:22.810Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3893,
+      "kind": "fact",
+      "factId": "sleep-24",
+      "promptId": "p02",
+      "mechanism": "implementation_intention",
+      "slot": "midday_essentialism",
+      "at": "2026-12-18T17:20:22.810Z"
+    },
     {
       "messageId": 3868,
       "kind": "fact",
@@ -4284,20 +4305,10 @@
       "mechanism": null,
       "slot": "morning_light",
       "at": "2026-12-17T12:15:13.824Z"
-    },
-    {
-      "messageId": 3831,
-      "kind": "intake",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "intake",
-      "at": "2026-12-17T11:00:23.120Z"
     }
   ],
   "promptCycle": 24,
   "promptRemaining": [
-    "p02",
     "p24",
     "p19",
     "p11",
