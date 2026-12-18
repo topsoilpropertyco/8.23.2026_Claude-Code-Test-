@@ -3,7 +3,6 @@
   "cycle": 12,
   "remaining": [
     "sleep-24",
-    "lucid-11",
     "lucid-14",
     "sleep-12",
     "sleep-05",
@@ -4245,11 +4244,33 @@
         "mechanism": "subtraction",
         "targetLabel": "9:09 PM",
         "at": "2026-12-18T02:09:02.840Z"
+      },
+      "terminal_bedtime": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "lucid-11",
+        "library": "lucid",
+        "category": "lucid-psych",
+        "jackpot": false,
+        "cycle": 12,
+        "promptId": "p13",
+        "mechanism": "mental_contrasting",
+        "targetLabel": "9:46 PM",
+        "at": "2026-12-18T02:46:25.350Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3860,
+      "kind": "fact",
+      "factId": "lucid-11",
+      "promptId": "p13",
+      "mechanism": "mental_contrasting",
+      "slot": "terminal_bedtime",
+      "at": "2026-12-18T02:46:25.350Z"
+    },
     {
       "messageId": 3858,
       "kind": "fact",
@@ -4348,20 +4369,10 @@
       "mechanism": null,
       "slot": "blue_blockers",
       "at": "2026-12-17T00:30:15.298Z"
-    },
-    {
-      "messageId": 3823,
-      "kind": "fact",
-      "factId": "lucid-03",
-      "promptId": "p27",
-      "mechanism": "minimum_viable",
-      "slot": "evening_winddown",
-      "at": "2026-12-16T23:28:07.163Z"
     }
   ],
   "promptCycle": 24,
   "promptRemaining": [
-    "p13",
     "p20",
     "p02",
     "p24",
