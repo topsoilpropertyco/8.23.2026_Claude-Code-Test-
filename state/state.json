@@ -22,112 +22,6 @@
     "sleep-33"
   ],
   "sends": {
-    "2026-11-09": {
-      "intake": {
-        "status": "sent",
-        "kind": "intake",
-        "targetLabel": "6:00 AM",
-        "at": "2026-11-09T11:00:08.069Z"
-      },
-      "morning_light": {
-        "status": "sent",
-        "kind": "habit",
-        "habit": "morning_light",
-        "whyId": "ml21",
-        "optional": true,
-        "cycle": 4,
-        "targetLabel": "7:15 AM",
-        "at": "2026-11-09T12:15:05.976Z"
-      },
-      "morning_reflection": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-40",
-        "library": "sleep",
-        "category": "biometrics",
-        "jackpot": false,
-        "cycle": 8,
-        "promptId": "p06",
-        "mechanism": "identity",
-        "targetLabel": "7:54 AM",
-        "at": "2026-11-09T12:57:45.751Z"
-      },
-      "midday_essentialism": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-30",
-        "library": "sleep",
-        "category": "cognition",
-        "jackpot": true,
-        "cycle": 8,
-        "promptId": "p07",
-        "mechanism": "elaborative_interrogation",
-        "targetLabel": "12:10 PM",
-        "at": "2026-11-09T17:10:14.281Z"
-      },
-      "afternoon_boundary": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-10",
-        "library": "sleep",
-        "category": "hormones",
-        "jackpot": false,
-        "cycle": 8,
-        "promptId": "p28",
-        "mechanism": "minimum_viable",
-        "targetLabel": "4:02 PM",
-        "at": "2026-11-09T21:02:05.706Z"
-      },
-      "evening_winddown": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "sleep-37",
-        "library": "sleep",
-        "category": "environment",
-        "jackpot": false,
-        "cycle": 8,
-        "promptId": "p01",
-        "mechanism": "implementation_intention",
-        "targetLabel": "6:14 PM",
-        "at": "2026-11-09T23:14:01.570Z"
-      },
-      "blue_blockers": {
-        "status": "sent",
-        "kind": "habit",
-        "habit": "blue_blockers",
-        "whyId": "bb24",
-        "optional": false,
-        "cycle": 4,
-        "targetLabel": "7:30 PM",
-        "at": "2026-11-10T00:30:08.879Z"
-      },
-      "work_shutdown": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "lucid-01",
-        "library": "lucid",
-        "category": "lucid-performance",
-        "jackpot": false,
-        "cycle": 8,
-        "promptId": "p27",
-        "mechanism": "minimum_viable",
-        "targetLabel": "9:05 PM",
-        "at": "2026-11-10T02:05:12.539Z"
-      },
-      "terminal_bedtime": {
-        "status": "sent",
-        "kind": "fact",
-        "factId": "lucid-02",
-        "library": "lucid",
-        "category": "lucid-neuro",
-        "jackpot": false,
-        "cycle": 8,
-        "promptId": "p04",
-        "mechanism": "identity",
-        "targetLabel": "10:10 PM",
-        "at": "2026-11-10T03:10:12.137Z"
-      }
-    },
     "2026-11-10": {
       "intake": {
         "status": "sent",
@@ -4252,10 +4146,27 @@
         "targetLabel": "9:47 PM",
         "at": "2026-12-19T02:47:07.890Z"
       }
+    },
+    "2026-12-19": {
+      "intake": {
+        "status": "sent",
+        "kind": "intake",
+        "targetLabel": "6:00 AM",
+        "at": "2026-12-19T11:00:11.280Z"
+      }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3906,
+      "kind": "intake",
+      "factId": null,
+      "promptId": null,
+      "mechanism": null,
+      "slot": "intake",
+      "at": "2026-12-19T11:00:11.280Z"
+    },
     {
       "messageId": 3904,
       "kind": "fact",
@@ -4354,15 +4265,6 @@
       "mechanism": "subtraction",
       "slot": "work_shutdown",
       "at": "2026-12-18T02:09:02.840Z"
-    },
-    {
-      "messageId": 3856,
-      "kind": "habit",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "blue_blockers",
-      "at": "2026-12-18T00:30:18.099Z"
     }
   ],
   "promptCycle": 24,
