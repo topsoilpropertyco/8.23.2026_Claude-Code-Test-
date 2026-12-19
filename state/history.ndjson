@@ -1060,3 +1060,4 @@
 {"date":"2026-12-19","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-19T11:00:11.280Z"}
 {"date":"2026-12-19","slot":"morning_light","status":"sent","kind":"habit","habit":"morning_light","whyId":"ml06","optional":false,"cycle":5,"targetLabel":"7:15 AM","at":"2026-12-19T12:15:15.150Z"}
 {"date":"2026-12-19","slot":"morning_reflection","status":"sent","kind":"fact","factId":"sleep-19","library":"sleep","category":"performance","jackpot":false,"cycle":12,"promptId":"p24","mechanism":"episodic_future_thinking","targetLabel":"8:02 AM","at":"2026-12-19T13:02:00.803Z"}
+{"date":"2026-12-19","slot":"midday_essentialism","status":"sent","kind":"fact","factId":"sleep-30","library":"sleep","category":"cognition","jackpot":false,"cycle":12,"promptId":"p08","mechanism":"elaborative_interrogation","targetLabel":"12:12 PM","at":"2026-12-19T17:12:04.436Z"}
