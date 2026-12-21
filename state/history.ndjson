@@ -1075,3 +1075,4 @@
 {"date":"2026-12-20","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb10","optional":false,"cycle":5,"targetLabel":"7:30 PM","at":"2026-12-21T00:30:12.246Z"}
 {"date":"2026-12-20","slot":"work_shutdown","status":"sent","kind":"fact","factId":"sleep-26","library":"sleep","category":"cardiometabolic","jackpot":false,"cycle":12,"promptId":"p23","mechanism":"episodic_future_thinking","targetLabel":"8:59 PM","at":"2026-12-21T01:59:16.473Z"}
 {"date":"2026-12-20","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"sleep-36","library":"sleep","category":"performance","jackpot":false,"cycle":12,"promptId":"p13","mechanism":"mental_contrasting","targetLabel":"10:08 PM","at":"2026-12-21T03:08:16.289Z"}
+{"date":"2026-12-21","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-21T11:00:31.876Z"}
