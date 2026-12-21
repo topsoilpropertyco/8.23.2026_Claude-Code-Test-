@@ -5,7 +5,6 @@
     "sleep-39",
     "sleep-35",
     "lucid-12",
-    "sleep-40",
     "lucid-15",
     "sleep-33"
   ],
@@ -4151,11 +4150,33 @@
         "cycle": 5,
         "targetLabel": "7:15 AM",
         "at": "2026-12-21T12:15:10.972Z"
+      },
+      "morning_reflection": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "sleep-40",
+        "library": "sleep",
+        "category": "biometrics",
+        "jackpot": false,
+        "cycle": 12,
+        "promptId": "p06",
+        "mechanism": "identity",
+        "targetLabel": "8:10 AM",
+        "at": "2026-12-21T13:10:08.464Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 3963,
+      "kind": "fact",
+      "factId": "sleep-40",
+      "promptId": "p06",
+      "mechanism": "identity",
+      "slot": "morning_reflection",
+      "at": "2026-12-21T13:10:08.464Z"
+    },
     {
       "messageId": 3962,
       "kind": "habit",
@@ -4254,20 +4275,10 @@
       "mechanism": null,
       "slot": "intake",
       "at": "2026-12-20T11:00:51.022Z"
-    },
-    {
-      "messageId": 3929,
-      "kind": "fact",
-      "factId": "lucid-09",
-      "promptId": "p18",
-      "mechanism": "self_efficacy",
-      "slot": "terminal_bedtime",
-      "at": "2026-12-20T03:01:07.461Z"
     }
   ],
   "promptCycle": 25,
   "promptRemaining": [
-    "p06",
     "p25",
     "p11",
     "p22",
