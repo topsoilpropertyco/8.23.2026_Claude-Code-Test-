@@ -1093,3 +1093,4 @@
 {"date":"2026-12-22","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb18","optional":false,"cycle":6,"targetLabel":"7:30 PM","at":"2026-12-23T00:30:04.598Z"}
 {"date":"2026-12-22","slot":"work_shutdown","status":"sent","kind":"fact","factId":"lucid-15","library":"lucid","category":"lucid-clinical","jackpot":false,"cycle":13,"promptId":"p27","mechanism":"minimum_viable","targetLabel":"9:08 PM","at":"2026-12-23T02:08:26.638Z"}
 {"date":"2026-12-22","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"sleep-04","library":"sleep","category":"cardiometabolic","jackpot":false,"cycle":13,"promptId":"p10","mechanism":"prospective_regret","targetLabel":"10:00 PM","at":"2026-12-23T03:00:12.547Z"}
+{"date":"2026-12-23","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-23T11:00:01.257Z"}
