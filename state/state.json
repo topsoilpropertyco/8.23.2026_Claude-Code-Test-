@@ -9,7 +9,6 @@
     "lucid-11",
     "sleep-07",
     "lucid-12",
-    "sleep-27",
     "sleep-35",
     "lucid-05",
     "sleep-37",
@@ -4227,11 +4226,33 @@
         "mechanism": "implementation_intention",
         "targetLabel": "12:09 PM",
         "at": "2026-12-23T17:09:18.697Z"
+      },
+      "afternoon_boundary": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "sleep-27",
+        "library": "sleep",
+        "category": "environment",
+        "jackpot": false,
+        "cycle": 13,
+        "promptId": "p15",
+        "mechanism": "anchoring",
+        "targetLabel": "3:52 PM",
+        "at": "2026-12-23T20:52:21.198Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 4031,
+      "kind": "fact",
+      "factId": "sleep-27",
+      "promptId": "p15",
+      "mechanism": "anchoring",
+      "slot": "afternoon_boundary",
+      "at": "2026-12-23T20:52:21.197Z"
+    },
     {
       "messageId": 4029,
       "kind": "fact",
@@ -4330,15 +4351,6 @@
       "mechanism": "attribution",
       "slot": "morning_reflection",
       "at": "2026-12-22T13:09:13.770Z"
-    },
-    {
-      "messageId": 3994,
-      "kind": "habit",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "morning_light",
-      "at": "2026-12-22T12:15:19.988Z"
     }
   ],
   "promptCycle": 25,
@@ -4346,8 +4358,7 @@
     "p17",
     "p16",
     "p08",
-    "p26",
-    "p15"
+    "p26"
   ],
   "coachRotation": 34,
   "affirmRotation": {
