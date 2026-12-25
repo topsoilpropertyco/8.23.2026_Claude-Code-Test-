@@ -1111,3 +1111,4 @@
 {"date":"2026-12-24","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb08","optional":false,"cycle":6,"targetLabel":"7:30 PM","at":"2026-12-25T00:30:12.859Z"}
 {"date":"2026-12-24","slot":"work_shutdown","status":"sent","kind":"fact","factId":"sleep-07","library":"sleep","category":"immunity","jackpot":false,"cycle":13,"promptId":"p16","mechanism":"anchoring","targetLabel":"9:06 PM","at":"2026-12-25T02:06:25.882Z"}
 {"date":"2026-12-24","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"sleep-36","library":"sleep","category":"performance","jackpot":false,"cycle":13,"promptId":"p18","mechanism":"self_efficacy","targetLabel":"10:11 PM","at":"2026-12-25T03:11:04.881Z"}
+{"date":"2026-12-25","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-25T11:00:16.124Z"}
