@@ -4,7 +4,6 @@
   "remaining": [
     "sleep-36",
     "lucid-11",
-    "sleep-07",
     "lucid-12",
     "sleep-37",
     "sleep-32",
@@ -4255,11 +4254,33 @@
         "cycle": 6,
         "targetLabel": "7:30 PM",
         "at": "2026-12-25T00:30:12.859Z"
+      },
+      "work_shutdown": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "sleep-07",
+        "library": "sleep",
+        "category": "immunity",
+        "jackpot": false,
+        "cycle": 13,
+        "promptId": "p16",
+        "mechanism": "anchoring",
+        "targetLabel": "9:06 PM",
+        "at": "2026-12-25T02:06:25.882Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 4069,
+      "kind": "fact",
+      "factId": "sleep-07",
+      "promptId": "p16",
+      "mechanism": "anchoring",
+      "slot": "work_shutdown",
+      "at": "2026-12-25T02:06:25.882Z"
+    },
     {
       "messageId": 4067,
       "kind": "habit",
@@ -4358,20 +4379,10 @@
       "mechanism": "self_efficacy",
       "slot": "evening_winddown",
       "at": "2026-12-23T23:09:26.387Z"
-    },
-    {
-      "messageId": 4031,
-      "kind": "fact",
-      "factId": "sleep-27",
-      "promptId": "p15",
-      "mechanism": "anchoring",
-      "slot": "afternoon_boundary",
-      "at": "2026-12-23T20:52:21.197Z"
     }
   ],
   "promptCycle": 26,
   "promptRemaining": [
-    "p16",
     "p26",
     "p20",
     "p18",
