@@ -1130,3 +1130,4 @@
 {"date":"2026-12-26","slot":"work_shutdown","status":"sent","kind":"fact","factId":"sleep-26","library":"sleep","category":"cardiometabolic","jackpot":false,"cycle":13,"promptId":"p11","mechanism":"prospective_regret","targetLabel":"8:52 PM","at":"2026-12-27T01:52:03.546Z"}
 {"date":"2026-12-26","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"lucid-09","library":"lucid","category":"lucid-neuro","jackpot":false,"cycle":13,"promptId":"p13","mechanism":"mental_contrasting","targetLabel":"10:08 PM","at":"2026-12-27T03:08:12.354Z"}
 {"date":"2026-12-27","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-27T11:00:41.520Z"}
+{"date":"2026-12-27","slot":"morning_light","status":"sent","kind":"habit","habit":"morning_light","whyId":"ml04","optional":true,"cycle":6,"targetLabel":"7:15 AM","at":"2026-12-27T12:15:06.578Z"}
