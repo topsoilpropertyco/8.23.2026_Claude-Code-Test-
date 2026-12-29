@@ -1147,3 +1147,4 @@
 {"date":"2026-12-28","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb15","optional":false,"cycle":6,"targetLabel":"7:30 PM","at":"2026-12-29T00:30:23.616Z"}
 {"date":"2026-12-28","slot":"work_shutdown","status":"sent","kind":"fact","factId":"lucid-06","library":"lucid","category":"lucid-creative","jackpot":false,"cycle":13,"promptId":"p04","mechanism":"identity","targetLabel":"9:12 PM","at":"2026-12-29T02:12:10.031Z"}
 {"date":"2026-12-28","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"lucid-08","library":"lucid","category":"lucid-induction","jackpot":true,"cycle":13,"promptId":"p16","mechanism":"anchoring","targetLabel":"10:11 PM","at":"2026-12-29T03:11:23.045Z"}
+{"date":"2026-12-29","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-29T11:00:15.244Z"}
