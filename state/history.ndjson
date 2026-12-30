@@ -1156,3 +1156,4 @@
 {"date":"2026-12-29","slot":"blue_blockers","status":"sent","kind":"habit","habit":"blue_blockers","whyId":"bb23","optional":false,"cycle":6,"targetLabel":"7:30 PM","at":"2026-12-30T00:30:10.446Z"}
 {"date":"2026-12-29","slot":"work_shutdown","status":"sent","kind":"fact","factId":"sleep-09","library":"sleep","category":"cognition","jackpot":false,"cycle":13,"promptId":"p01","mechanism":"implementation_intention","targetLabel":"8:54 PM","at":"2026-12-30T01:54:11.523Z"}
 {"date":"2026-12-29","slot":"terminal_bedtime","status":"sent","kind":"fact","factId":"lucid-02","library":"lucid","category":"lucid-neuro","jackpot":false,"cycle":13,"promptId":"p04","mechanism":"identity","targetLabel":"10:04 PM","at":"2026-12-30T03:04:26.304Z"}
+{"date":"2026-12-30","slot":"intake","status":"sent","kind":"intake","targetLabel":"6:00 AM","at":"2026-12-30T11:00:24.195Z"}
