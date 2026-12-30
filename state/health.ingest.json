@@ -1,22 +1,23 @@
 {
   "_comment": "What the last Oura pull actually saw. Public file: dates and counts only.",
-  "at": "2026-12-29T13:58:52.769Z",
+  "at": "2026-12-30T13:59:21.640Z",
   "requested": {
-    "start": "2026-12-26",
-    "end": "2026-12-29",
-    "periodEnd": "2026-12-30"
+    "start": "2026-12-27",
+    "end": "2026-12-30",
+    "periodEnd": "2026-12-31"
   },
   "rows": {
-    "dailySleep": 3,
-    "periods": 3,
-    "readiness": 3,
+    "dailySleep": 4,
+    "periods": 4,
+    "readiness": 4,
     "stress": 4
   },
   "daysWithScoreButNoPeriod": [],
   "periodDays": [
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "periodTypes": [
     "long_sleep"
