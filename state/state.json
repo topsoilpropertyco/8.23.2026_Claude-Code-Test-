@@ -13,7 +13,6 @@
     "sleep-26",
     "sleep-09",
     "lucid-14",
-    "sleep-18",
     "sleep-01",
     "lucid-05",
     "sleep-33",
@@ -4228,11 +4227,33 @@
         "mechanism": "episodic_future_thinking",
         "targetLabel": "12:04 PM",
         "at": "2027-01-01T17:04:16.900Z"
+      },
+      "afternoon_boundary": {
+        "status": "sent",
+        "kind": "fact",
+        "factId": "sleep-18",
+        "library": "sleep",
+        "category": "longevity",
+        "jackpot": true,
+        "cycle": 14,
+        "promptId": "p09",
+        "mechanism": "elaborative_interrogation",
+        "targetLabel": "3:51 PM",
+        "at": "2027-01-01T20:51:19.098Z"
       }
     }
   },
   "inboxOffset": 697606586,
   "pending": [
+    {
+      "messageId": 4268,
+      "kind": "fact",
+      "factId": "sleep-18",
+      "promptId": "p09",
+      "mechanism": "elaborative_interrogation",
+      "slot": "afternoon_boundary",
+      "at": "2027-01-01T20:51:19.098Z"
+    },
     {
       "messageId": 4266,
       "kind": "fact",
@@ -4331,15 +4352,6 @@
       "mechanism": "identity",
       "slot": "morning_reflection",
       "at": "2026-12-31T13:16:24.358Z"
-    },
-    {
-      "messageId": 4228,
-      "kind": "habit",
-      "factId": null,
-      "promptId": null,
-      "mechanism": null,
-      "slot": "morning_light",
-      "at": "2026-12-31T12:15:21.618Z"
     }
   ],
   "promptCycle": 27,
@@ -4347,7 +4359,6 @@
     "p19",
     "p23",
     "p27",
-    "p09",
     "p26",
     "p18",
     "p21"
